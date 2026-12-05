@@ -8,103 +8,331 @@
   <link rel="icon" href="icon.png" type="image/png" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { -webkit-text-size-adjust: 100%; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: #fcfbf9;
       color: #1a1a1a;
-      line-height: 1.65;
+      line-height: 1.6;
       font-size: 17px;
     }
     a { color: #6c8065; text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .page {
+    img { max-width: 100%; height: auto; }
+    .wrap {
       width: 100%;
-      max-width: 720px;
+      max-width: 880px;
       margin: 0 auto;
-      padding: 48px 20px 80px;
+      padding: 0 22px;
     }
-    header { margin-bottom: 40px; }
-    .brand {
+    header.nav {
+      padding: 18px 0;
+      border-bottom: 1px solid #ebe6de;
+    }
+    header.nav .wrap {
       display: flex;
       align-items: center;
-      gap: 14px;
-      margin-bottom: 28px;
+      justify-content: space-between;
+      gap: 16px;
     }
-    .brand img {
-      width: 56px;
-      height: 56px;
-      border-radius: 14px;
-    }
-    h1 {
-      font-size: 2rem;
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: inherit;
+      text-decoration: none;
       font-weight: 700;
       letter-spacing: -0.03em;
-      line-height: 1.2;
     }
-    .tagline {
-      margin-top: 12px;
-      font-size: 1.15rem;
+    .nav-brand img { width: 36px; height: 36px; border-radius: 9px; }
+    .nav-links { display: flex; gap: 18px; font-size: 15px; }
+    .hero { padding: 64px 0 24px; }
+    .hero h1 {
+      font-size: clamp(2.1rem, 6vw, 3.1rem);
+      font-weight: 730;
+      letter-spacing: -0.04em;
+      line-height: 1.12;
+      margin-bottom: 16px;
+    }
+    .hero .tagline {
+      font-size: clamp(1.1rem, 2.6vw, 1.28rem);
       color: #3a3a3a;
-      max-width: 38rem;
+      max-width: 34rem;
+      margin-bottom: 28px;
     }
-    h2 {
-      font-size: 1.05rem;
+    .store-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 16px;
+      border: 1px solid #d7d2ca;
+      border-radius: 12px;
+      background: #fff;
+      color: #888;
+      font-size: 13px;
+      line-height: 1.25;
+      text-decoration: none;
+      cursor: default;
+    }
+    .store-badge strong {
+      display: block;
+      color: #444;
+      font-size: 15px;
       font-weight: 650;
-      letter-spacing: 0.02em;
+    }
+    .store-badge svg { flex-shrink: 0; }
+    section { padding: 28px 0; }
+    h2 {
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: #6c8065;
-      margin: 36px 0 12px;
+      margin-bottom: 12px;
     }
-    p { margin-bottom: 14px; color: #222; }
-    ul {
-      padding-left: 1.2rem;
-      margin-bottom: 8px;
+    .lead { max-width: 40rem; color: #222; }
+    .features {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 8px;
     }
-    li { margin-bottom: 8px; color: #222; }
+    @media (min-width: 640px) {
+      .features { grid-template-columns: 1fr 1fr; }
+    }
+    .feature {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 16px 16px 16px 14px;
+      background: #fff;
+      border: 1px solid #efeae3;
+      border-radius: 14px;
+    }
+    .icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: #eef2eb;
+      color: #6c8065;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .feature h3 { font-size: 1.02rem; font-weight: 650; letter-spacing: -0.02em; margin-bottom: 2px; }
+    .feature p { font-size: 0.95rem; color: #444; }
+    .phones {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 28px;
+      padding: 12px 0 8px;
+    }
+    .phone {
+      width: 260px;
+      background: #1c1c1c;
+      border-radius: 32px;
+      padding: 10px;
+      box-shadow: 0 18px 40px rgba(40, 36, 28, 0.14);
+    }
+    .phone-screen {
+      background: #fcfbf9;
+      border-radius: 24px;
+      overflow: hidden;
+      min-height: 460px;
+      padding: 18px 14px 20px;
+    }
+    .phone-label {
+      text-align: center;
+      margin-top: 10px;
+      font-size: 13px;
+      color: #666;
+    }
+    .status { text-align: center; font-size: 11px; color: #999; margin-bottom: 10px; }
+    .app-title { font-weight: 700; font-size: 20px; letter-spacing: -0.03em; margin-bottom: 2px; }
+    .app-sub { font-size: 12px; color: #666; margin-bottom: 16px; }
+    .kpi { font-size: 28px; font-weight: 720; letter-spacing: -0.04em; }
+    .kpi span { display: block; font-size: 11px; font-weight: 600; color: #6c8065; letter-spacing: 0.04em; text-transform: uppercase; margin-bottom: 2px; }
+    .bar-row { display: flex; align-items: center; gap: 8px; margin: 8px 0; font-size: 12px; }
+    .bar-row b { width: 72px; font-weight: 550; }
+    .bar { flex: 1; height: 7px; background: #eee8e0; border-radius: 99px; overflow: hidden; }
+    .bar i { display: block; height: 100%; background: #6c8065; border-radius: 99px; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 9px 0;
+      border-top: 1px solid #efeae3;
+      font-size: 13px;
+    }
+    .row .muted { color: #888; font-size: 11px; }
+    .pill {
+      display: inline-block;
+      background: #eef2eb;
+      color: #4f5e4a;
+      border-radius: 999px;
+      padding: 2px 8px;
+      font-size: 11px;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
     footer {
-      margin-top: 56px;
-      padding-top: 24px;
+      margin-top: 28px;
+      padding: 28px 0 48px;
       border-top: 1px solid #e6e2dc;
       color: #666;
       font-size: 0.95rem;
     }
-    footer p { color: #666; margin-bottom: 8px; }
+    footer p { margin-bottom: 8px; }
   </style>
 </head>
 <body>
-  <main class="page">
-    <header>
-      <div class="brand">
-        <img src="icon.png" alt="Claredger icon" width="56" height="56" />
+  <header class="nav">
+    <div class="wrap">
+      <a class="nav-brand" href="./">
+        <img src="icon.png" alt="" width="36" height="36" />
+        Claredger
+      </a>
+      <nav class="nav-links">
+        <a href="privacy/">Privacy</a>
+        <a href="mailto:claredger@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
         <h1>Claredger</h1>
+        <p class="tagline">Snap receipts, see exactly where your money goes, and share views with the people you split spending with.</p>
+        <div class="store-badge" aria-label="App Store coming soon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 12.7c0-2.4 2-3.3 2.1-3.3-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.7.9s-2-.9-3.3-.8c-1.7.1-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.3 2.5 1.3-.1 1.8-.8 3.4-.8s2 .8 3.4.8 2.2-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM14.6 5.8c.7-.9 1.2-2.1 1.1-3.3-1 .1-2.3.7-3.1 1.6-.7.8-1.3 2.1-1.1 3.3 1.2.1 2.4-.6 3.1-1.6z"/></svg>
+          <span>Coming soon on the<br><strong>App Store</strong></span>
+        </div>
       </div>
-      <p class="tagline">Snap receipts, see exactly where your money goes, and share views with the people you split spending with.</p>
-    </header>
+    </section>
 
-    <h2>About</h2>
-    <p>Claredger is a mobile ledger for your receipts and shared expenses. Scan a receipt, keep a clear record of what you spent, and settle up fairly with flatmates, partners, or a small group — in the currency you prefer, in English or Chinese.</p>
+    <section>
+      <div class="wrap">
+        <h2>What it does</h2>
+        <p class="lead">Claredger is a mobile ledger for your receipts and shared expenses. Scan a receipt, keep a clear record of what you spent — including day-to-day and travel spending — and settle up fairly with flatmates, partners, or a small group, in the currency you prefer, in English or Traditional Chinese.</p>
+      </div>
+    </section>
 
-    <h2>Features</h2>
-    <ul>
-      <li>Scan or upload a receipt and read the merchant, items, date, and totals</li>
-      <li>Track spending and see where your money goes</li>
-      <li>Share views and split expenses with people you spend with</li>
-      <li>Record settlements and keep running balances in view</li>
-      <li>Convert amounts into your preferred currency</li>
-      <li>Use the app in English or Traditional Chinese</li>
-      <li>Export your receipts to CSV, or delete your account from Settings</li>
-    </ul>
+    <section>
+      <div class="wrap">
+        <h2>Features</h2>
+        <div class="features">
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="6" y="5" width="12" height="16" rx="2"/><circle cx="12" cy="17" r="1.2" fill="currentColor" stroke="none"/><path d="M9 9h6M9 12h4"/></svg>
+            </div>
+            <div>
+              <h3>Scan receipts</h3>
+              <p>Snap or upload a photo and read the merchant, items, date, and totals.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 16l5-5 3 3 8-8"/><path d="M15 6h5v5"/></svg>
+            </div>
+            <div>
+              <h3>See your spending</h3>
+              <p>Track totals and insights so you can see where your money goes.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="8" cy="9" r="2.4"/><circle cx="16" cy="9" r="2.4"/><path d="M4.5 17c.7-2 2.3-3 3.5-3s2.8 1 3.5 3M12.5 17c.7-2 2.3-3 3.5-3s2.8 1 3.5 3"/></svg>
+            </div>
+            <div>
+              <h3>Share and settle up</h3>
+              <p>Create shared views with people you split spending with, and record settlements.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5c.6-.8 1.5-1.2 2.5-1.2 1.6 0 2.6.8 2.6 2.1s-1 2-2.6 2.2c-1.5.2-2.6.8-2.6 2.2 0 1.3 1.1 2.1 2.7 2.1 1.1 0 2-.4 2.6-1.2"/></svg>
+            </div>
+            <div>
+              <h3>Any currency</h3>
+              <p>Convert amounts into your preferred currency as you go.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h8"/></svg>
+            </div>
+            <div>
+              <h3>English and 中文</h3>
+              <p>Use the app in English or Traditional Chinese.</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 4v10"/><path d="M8 10l4 4 4-4"/><path d="M6 18h12"/></svg>
+            </div>
+            <div>
+              <h3>Export or delete</h3>
+              <p>Download your receipts as CSV, or delete your account from Settings.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <h2>Privacy</h2>
-    <p>Read our <a href="privacy/">Privacy Policy</a>.</p>
-
-    <h2>Contact</h2>
-    <p>Questions about the app or your data: <a href="mailto:privacy@claredger.com">privacy@claredger.com</a>.</p>
-
-    <footer>
-      <p>&copy; 2026 Claredger. All rights reserved.</p>
-    </footer>
+    <section>
+      <div class="wrap">
+        <h2>Inside the app</h2>
+        <p class="lead">A look at spending insights and a shared settlement, with sample data.</p>
+        <div class="phones">
+          <div>
+            <div class="phone" aria-hidden="true">
+              <div class="phone-screen">
+                <div class="status">Claredger</div>
+                <div class="app-title">Insights</div>
+                <div class="app-sub">This month · HKD</div>
+                <div class="kpi"><span>Spent</span>HK$4,280</div>
+                <div style="margin: 18px 0 8px; font-size: 12px; font-weight: 650;">By category</div>
+                <div class="bar-row"><b>Food</b><div class="bar"><i style="width:78%"></i></div></div>
+                <div class="bar-row"><b>Transit</b><div class="bar"><i style="width:42%"></i></div></div>
+                <div class="bar-row"><b>Travel</b><div class="bar"><i style="width:55%"></i></div></div>
+                <div class="bar-row"><b>Other</b><div class="bar"><i style="width:24%"></i></div></div>
+                <div style="margin: 18px 0 0; font-size: 12px; font-weight: 650;">Recent</div>
+                <div class="row"><span>Harbour Cafe<br><span class="muted">12 May</span></span><span>HK$86</span></div>
+                <div class="row"><span>MTR<br><span class="muted">11 May</span></span><span>HK$24</span></div>
+                <div class="row"><span>Bookstore<br><span class="muted">9 May</span></span><span>HK$158</span></div>
+              </div>
+            </div>
+            <p class="phone-label">Spending insights</p>
+          </div>
+          <div>
+            <div class="phone" aria-hidden="true">
+              <div class="phone-screen">
+                <div class="status">Shared view</div>
+                <div class="app-title">Flat expenses</div>
+                <div class="app-sub">Alex, Sam · 2 members</div>
+                <span class="pill">1 settlement</span>
+                <div class="kpi"><span>Covered</span>HK$1,240.50</div>
+                <div style="margin: 16px 0 6px; font-size: 12px; color: #666;">Alex → Sam</div>
+                <div class="row"><span>Grocer<br><span class="muted">3 May</span></span><span>HK$320.00</span></div>
+                <div class="row"><span>Utilities<br><span class="muted">1 May</span></span><span>HK$540.50</span></div>
+                <div class="row"><span>Dinner<br><span class="muted">28 Apr</span></span><span>HK$380.00</span></div>
+              </div>
+            </div>
+            <p class="phone-label">Shared settlement</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <div class="wrap">
+      <p><a href="privacy/">Privacy Policy</a></p>
+      <p>Contact: <a href="mailto:claredger@gmail.com">claredger@gmail.com</a></p>
+      <p>&copy; 2026 Claredger. All rights reserved.</p>
+    </div>
+  </footer>
 </body>
 </html>
