@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claredger — 收據帳簿與共享開支</title>
+  <meta name="description" content="拍攝收據、清楚看見錢花去邊、並與分帳對象共享視圖。支援英文與繁體中文。" />
+  <link rel="icon" href="/icon.png" type="image/png" />
+  <link rel="alternate" hreflang="en" href="/" />
+  <link rel="alternate" hreflang="zh-Hant" href="/zh/" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至內容</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="nav-brand" href="/zh/">
+        <img src="/icon.png" alt="" width="36" height="36" />
+        Claredger
+      </a>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">選單</button>
+      <div class="nav-panel" id="site-nav">
+        <ul class="nav-links">
+          <li><a href="/zh/how-it-works/">使用方法</a></li>
+          <li><a href="/zh/features/">功能</a></li>
+          <li><a href="/zh/faq/">常見問題</a></li>
+          <li><a href="/zh/privacy/">私隱</a></li>
+          <li><a href="/zh/contact/">聯絡</a></li>
+        </ul>
+        <div class="lang-switch" aria-label="語言">
+          <a href="/" data-lang-set="en">EN</a>
+          <span class="sep" aria-hidden="true">|</span>
+          <a href="/zh/" aria-current="true" data-lang-set="zh">中文</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">收據帳簿 · 共享開支</p>
+          <h1>清楚看見錢花去邊——分帳亦有據可查</h1>
+          <p class="tagline">拍攝收據，保留日常與旅途開支的清晰紀錄，並與室友、伴侶或小團體共享視圖——可用你偏好的貨幣，介面支援英文或繁體中文。</p>
+          <div class="hero-actions">
+            <div class="store-badge" aria-label="即將於 App Store 推出">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 12.7c0-2.4 2-3.3 2.1-3.3-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.7.9s-2-.9-3.3-.8c-1.7.1-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.3 2.5 1.3-.1 1.8-.8 3.4-.8s2 .8 3.4.8 2.2-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM14.6 5.8c.7-.9 1.2-2.1 1.1-3.3-1 .1-2.3.7-3.1 1.6-.7.8-1.3 2.1-1.1 3.3 1.2.1 2.4-.6 3.1-1.6z"/></svg>
+              <span>即將於<br><strong>App Store</strong> 推出</span>
+            </div>
+            <a class="btn-secondary" href="/zh/how-it-works/">使用方法</a>
+          </div>
+          <p class="hero-note">Claredger 是收據與共享開支的流動應用程式。App Store 公開上架尚未推出。</p>
+        </div>
+        <div class="hero-phone" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-screen">
+              <span class="sample-badge">範例數據</span>
+              <div class="status">Claredger</div>
+              <div class="app-title">洞察</div>
+              <div class="app-sub">本月 · HKD</div>
+              <div class="kpi"><span>已花費</span>HK$4,280</div>
+              <div style="margin: 18px 0 8px; font-size: 12px; font-weight: 650;">按類別</div>
+              <div class="bar-row"><b>飲食</b><div class="bar"><i style="width:78%"></i></div></div>
+              <div class="bar-row"><b>交通</b><div class="bar"><i style="width:42%"></i></div></div>
+              <div class="bar-row"><b>旅行</b><div class="bar"><i style="width:55%"></i></div></div>
+              <div class="bar-row"><b>其他</b><div class="bar"><i style="width:24%"></i></div></div>
+              <div style="margin: 18px 0 0; font-size: 12px; font-weight: 650;">最近</div>
+              <div class="row"><span>Harbour Cafe<br><span class="muted">5 月 12 日</span></span><span>HK$86</span></div>
+              <div class="row"><span>港鐵<br><span class="muted">5 月 11 日</span></span><span>HK$24</span></div>
+              <div class="row"><span>書店<br><span class="muted">5 月 9 日</span></span><span>HK$158</span></div>
+            </div>
+          </div>
+          <p class="phone-label">開支洞察（範例）</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">這是甚麼</p>
+          <h2 class="section-title">可共享的收據帳簿</h2>
+          <p class="lead">Claredger 幫你記下收據、掌握個人開支，並與分帳對象把共享開支整理清楚——不用把日常錢銀變成沒人更新的試算表。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">使用方法</p>
+          <h2 class="section-title">由相片到清晰紀錄</h2>
+          <p class="lead">每次消費都可以跟住這四步。</p>
+        </div>
+        <div class="steps steps-4">
+          <article class="step">
+            <h3>拍攝收據</h3>
+            <p>用相機拍攝或上載相片。Claredger 會讀取商戶、品項、日期與總額。</p>
+          </article>
+          <article class="step">
+            <h3>覆核資料</h3>
+            <p>檢查自動抽出的內容，有需要就略作修改，再存入你的帳簿。</p>
+          </article>
+          <article class="step">
+            <h3>追蹤開支</h3>
+            <p>查看總額與洞察——按類別與最近活動，涵蓋日常與旅途開支。</p>
+          </article>
+          <article class="step">
+            <h3>共享與結清</h3>
+            <p>邀請室友、伴侶或小團體加入共享視圖，並在互相還款時記錄結算。</p>
+          </article>
+        </div>
+        <p class="link-row"><a href="/zh/how-it-works/">閱讀完整流程 →</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">功能</p>
+          <h2 class="section-title">為真實收據與真實分帳而設</h2>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><rect x="6" y="5" width="12" height="16" rx="2"/><circle cx="12" cy="17" r="1.2" fill="currentColor" stroke="none"/><path d="M9 9h6M9 12h4"/></svg>
+            </div>
+            <div>
+              <h3>掃描收據</h3>
+              <p>拍攝或上載相片，讀取商戶、品項、日期與總額。</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M4 16l5-5 3 3 8-8"/><path d="M15 6h5v5"/></svg>
+            </div>
+            <div>
+              <h3>看見開支</h3>
+              <p>追蹤總額與洞察，清楚知道錢花去邊。</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="8" cy="9" r="2.4"/><circle cx="16" cy="9" r="2.4"/><path d="M4.5 17c.7-2 2.3-3 3.5-3s2.8 1 3.5 3M12.5 17c.7-2 2.3-3 3.5-3s2.8 1 3.5 3"/></svg>
+            </div>
+            <div>
+              <h3>共享與結清</h3>
+              <p>與分帳對象建立共享視圖，並記錄結算。</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v8M9.5 10.5c.6-.8 1.5-1.2 2.5-1.2 1.6 0 2.6.8 2.6 2.1s-1 2-2.6 2.2c-1.5.2-2.6.8-2.6 2.2 0 1.3 1.1 2.1 2.7 2.1 1.1 0 2-.4 2.6-1.2"/></svg>
+            </div>
+            <div>
+              <h3>多種貨幣</h3>
+              <p>隨時把金額轉換成你偏好的貨幣。</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M5 7h14M5 12h14M5 17h8"/></svg>
+            </div>
+            <div>
+              <h3>英文與中文</h3>
+              <p>應用程式支援英文或繁體中文。</p>
+            </div>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path d="M12 4v10"/><path d="M8 10l4 4 4-4"/><path d="M6 18h12"/></svg>
+            </div>
+            <div>
+              <h3>匯出或刪除</h3>
+              <p>可下載 CSV，或在設定中刪除帳戶。</p>
+            </div>
+          </article>
+        </div>
+        <p class="link-row"><a href="/zh/features/">了解各項功能詳情 →</a></p>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-label">應用程式內貌</p>
+          <h2 class="section-title">平靜地查看開支與結算</h2>
+          <p class="lead">以下手機畫面使用範例數據，方便展示版面——並非真實帳戶數字。</p>
+        </div>
+        <div class="phones">
+          <div>
+            <div class="phone" aria-hidden="true">
+              <div class="phone-screen">
+                <span class="sample-badge">範例數據</span>
+                <div class="status">Claredger</div>
+                <div class="app-title">洞察</div>
+                <div class="app-sub">本月 · HKD</div>
+                <div class="kpi"><span>已花費</span>HK$4,280</div>
+                <div style="margin: 18px 0 8px; font-size: 12px; font-weight: 650;">按類別</div>
+                <div class="bar-row"><b>飲食</b><div class="bar"><i style="width:78%"></i></div></div>
+                <div class="bar-row"><b>交通</b><div class="bar"><i style="width:42%"></i></div></div>
+                <div class="bar-row"><b>旅行</b><div class="bar"><i style="width:55%"></i></div></div>
+                <div class="bar-row"><b>其他</b><div class="bar"><i style="width:24%"></i></div></div>
+                <div style="margin: 18px 0 0; font-size: 12px; font-weight: 650;">最近</div>
+                <div class="row"><span>Harbour Cafe<br><span class="muted">5 月 12 日</span></span><span>HK$86</span></div>
+                <div class="row"><span>港鐵<br><span class="muted">5 月 11 日</span></span><span>HK$24</span></div>
+                <div class="row"><span>書店<br><span class="muted">5 月 9 日</span></span><span>HK$158</span></div>
+              </div>
+            </div>
+            <p class="phone-label">開支洞察</p>
+          </div>
+          <div>
+            <div class="phone" aria-hidden="true">
+              <div class="phone-screen">
+                <span class="sample-badge">範例數據</span>
+                <div class="status">共享視圖</div>
+                <div class="app-title">單位開支</div>
+                <div class="app-sub">Alex、Sam · 2 位成員</div>
+                <span class="pill">1 筆結算</span>
+                <div class="kpi"><span>已承擔</span>HK$1,240.50</div>
+                <div style="margin: 16px 0 6px; font-size: 12px; color: #666;">Alex → Sam</div>
+                <div class="row"><span>雜貨<br><span class="muted">5 月 3 日</span></span><span>HK$320.00</span></div>
+                <div class="row"><span>水電<br><span class="muted">5 月 1 日</span></span><span>HK$540.50</span></div>
+                <div class="row"><span>晚餐<br><span class="muted">4 月 28 日</span></span><span>HK$380.00</span></div>
+              </div>
+            </div>
+            <p class="phone-label">共享結算</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="wrap">
+        <h2>即將於 App Store 推出</h2>
+        <p>Claredger 正準備公開上架。在此之前，你可以先了解使用方法、功能，以及我們如何處理你的資料。</p>
+        <div class="cta-actions">
+          <div class="store-badge" aria-label="即將於 App Store 推出">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.7 12.7c0-2.4 2-3.3 2.1-3.3-1.2-1.7-3-1.9-3.6-1.9-1.5-.2-3 .9-3.7.9s-2-.9-3.3-.8c-1.7.1-3.3 1-4.2 2.5-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.3 2.5 1.3-.1 1.8-.8 3.4-.8s2 .8 3.4.8 2.2-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM14.6 5.8c.7-.9 1.2-2.1 1.1-3.3-1 .1-2.3.7-3.1 1.6-.7.8-1.3 2.1-1.1 3.3 1.2.1 2.4-.6 3.1-1.6z"/></svg>
+            <span>即將於<br><strong>App Store</strong> 推出</span>
+          </div>
+          <a class="btn-secondary" href="/zh/faq/">常見問題</a>
+          <a class="btn-secondary" href="/zh/contact/">聯絡我們</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="footer-brand" href="/zh/">
+            <img src="/icon.png" alt="" width="28" height="28" />
+            Claredger
+          </a>
+          <p class="footer-blurb">收據與共享開支的流動帳簿——紀錄清晰，結算有據。</p>
+          <p>聯絡：<a href="mailto:claredger@gmail.com">claredger@gmail.com</a></p>
+        </div>
+        <div class="footer-col">
+          <h3>產品</h3>
+          <ul>
+            <li><a href="/zh/how-it-works/">使用方法</a></li>
+            <li><a href="/zh/features/">功能</a></li>
+            <li><a href="/zh/faq/">常見問題</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>關於</h3>
+          <ul>
+            <li><a href="/zh/privacy/">私隱政策</a></li>
+            <li><a href="/zh/contact/">聯絡</a></li>
+            <li><a href="/" data-lang-set="en">English</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Claredger. 保留所有權利。</p>
+        <p><a href="mailto:claredger@gmail.com">claredger@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/lang.js" defer></script>
+</body>
+</html>
